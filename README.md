@@ -1,6 +1,8 @@
 # 3D_measurement_of_cell_and_nucleus
 ImageJ macros and other scripts for performing 3D segmentation and measurement of cell and nucleus.
 
+If you use the macros and scripts, please cite the paper: Kiwanuka, Martin, et al. "A Microfluidic Stiffness Gradient Hydrogel Maps Cancer Cell Invasion Across Tumor-Relevant Mechanics." bioRxiv, 2026. https://doi.org/10.64898/2026.12.04.771538.
+
 For enquiries, please contact:  biejly@nus.edu.sg, martin.kiwanuka@u.nus.edu, mbioht@nus.edu.sg
 
 # Part 1: crop regions of different stiffness 
